@@ -1,0 +1,16 @@
+Order_ID,Product,Category,City,Quantity,Price
+1001,Laptop,Electronics,Lahore,2,80000
+1002,Mouse,Electronics,Karachi,5,1500
+1003,Chair,Furniture,Lahore,3,12000
+1004,Keyboard,Electronics,Islamabad,4,3000
+1005,Table,Furniture,Karachi,2,15000
+1006,Monitor,Electronics,Lahore,2,35000
+1007,Sofa,Furniture,Islamabad,1,55000
+1008,Headphones,Electronics,Lahore,6,4000
+1009,Bed,Furniture,Karachi,1,70000
+1010,Laptop,Electronics,Islamabad,1,82000
+1011,Chair,Furniture,Lahore,2,12500
+1012,Mouse,Electronics,Lahore,8,1400
+1013,Table,Furniture,Islamabad,1,16000
+1014,Monitor,Electronics,Karachi,3,34000
+1015,Sofa,Furniture,Lahore,1,56000
